@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-label="Ilustración de un sobre y una bolsa de compra en blanco y negro">
+  <rect width="520" height="300" fill="#ececec"/>
+  <rect x="70" y="80" width="200" height="140" fill="#0b0b0b"/>
+  <path d="M70 80 L170 160 L270 80" fill="none" stroke="#f5f5f5" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="320" y="110" width="130" height="130" fill="#f5f5f5" stroke="#0b0b0b" stroke-width="4"/>
+  <path d="M355 110 C355 70 415 70 415 110" fill="none" stroke="#0b0b0b" stroke-width="5"/>
+  <text x="385" y="187" text-anchor="middle" font-family="Didot,'Bodoni MT',Georgia,serif" font-size="22" letter-spacing="3" fill="#0b0b0b">NOIRE</text>
+</svg>

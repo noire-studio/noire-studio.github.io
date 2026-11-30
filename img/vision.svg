@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-label="Ilustración de un horizonte en escala de grises con un círculo luminoso">
+  <defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#bdbdbd"/></linearGradient></defs>
+  <rect width="520" height="360" fill="url(#c)"/>
+  <circle cx="260" cy="170" r="70" fill="#f5f5f5"/>
+  <path d="M0 240 L110 190 L190 230 L290 170 L390 225 L470 195 L520 220 V360 H0 Z" fill="#4b4b4b"/>
+  <path d="M0 290 L130 255 L240 290 L360 250 L520 285 V360 H0 Z" fill="#0b0b0b"/>
+</svg>

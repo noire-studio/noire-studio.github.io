@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Datos de contacto y formulario de pedidos de Noire.">
+  <title>Contáctanos | NOIRE</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="sitio">
+    <a class="marca" href="index.html" aria-label="NOIRE, ir al inicio">
+      <strong>NOIRE</strong>
+      <small>Playeras de nanocelulosa</small>
+    </a>
+    <nav aria-label="Navegación principal">
+      <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="mision.html">Misión</a></li>
+          <li><a href="vision.html">Visión</a></li>
+          <li><a href="tecnologia.html">Tecnología</a></li>
+          <li><a href="coleccion.html">Colección</a></li>
+          <li><a href="archivo.html">Archivo</a></li>
+          <li><a href="contacto.html" class="activo" aria-current="page">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <div class="contenedor dos" style="align-items:start">
+        <div>
+          <span class="sobretitulo">Contáctanos</span>
+          <h1 style="font-size:2.8rem">Hablemos</h1>
+          <p>Escríbenos para pedidos, tallas, pedidos corporativos o bordado personalizado. Respondemos en menos de 24 horas.</p>
+          <ul class="datos">
+            <li><strong>Correo electrónico</strong><a href="mailto:contacto@noire.example">contacto@noire.example</a></li>
+            <li><strong>Teléfono / WhatsApp</strong><a href="tel:+527441289515">744 128 9515</a> &middot; <a href="https://wa.me/527441289515">Escribir por WhatsApp</a></li>
+            <li><strong>Ubicación</strong>Ciudad de México, México (envíos a todo el país)</li>
+            <li><strong>Horario de atención</strong>Lunes a viernes, de 10:00 a 19:00 h</li>
+            <li><strong>Redes sociales</strong>@noire.mx (Instagram)</li>
+          </ul>
+          <figure style="margin-top:30px">
+            <img src="img/contacto.svg" alt="Ilustración de un sobre y una bolsa de compra Noire" width="520" height="300">
+            <figcaption>Figura 10. Escríbenos o haz tu pedido.</figcaption>
+          </figure>
+          <p class="nota">El correo y las redes sociales son ficticios, con fines educativos.</p>
+        </div>
+        <form action="#" method="post" aria-label="Formulario de pedido">
+          <h2>Haz tu pedido</h2>
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" required placeholder="tucorreo@ejemplo.com">
+          <label for="producto">Producto</label>
+          <select id="producto" name="producto">
+            <option>Playera Esencial</option><option>Playera Cuello V</option><option>Playera Atelier</option><option>Pack Trío</option><option>Edición limitada</option><option>Bordado de iniciales</option>
+          </select>
+          <label for="color">Color</label>
+          <select id="color" name="color"><option>Negro</option><option>Blanco</option><option>Gris grafito</option><option>Gris perla</option></select>
+          <label for="mensaje">Mensaje (talla, cantidad, iniciales)</label>
+          <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos qué necesitas"></textarea>
+          <button type="submit" class="boton oscuro">Enviar pedido</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sitio">
+    <span class="logo">NOIRE</span>
+    <div><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="mision.html">Misión</a><a href="vision.html">Visión</a><a href="tecnologia.html">Tecnología</a><a href="coleccion.html">Colección</a><a href="archivo.html">Archivo</a><a href="contacto.html">Contáctanos</a></div>
+    <p>Lo esencial, elevado. &middot; Ciudad de México &middot; Marca ficticia con fines educativos.</p>
+    <p>Proyecto del Tercer Parcial &middot; STEAM III y Emprendimiento III &middot; Agosto&ndash;Diciembre 2026</p>
+  </footer>
+</body>
+</html>
